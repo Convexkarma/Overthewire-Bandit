@@ -1,0 +1,10 @@
+4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+
+
+I learnt a new command called uniq and sort
+
+sort sorts the data in a specific order that you  can specify -u sorts according to uniqueness
+
+uniq is the command ---wait
+
+sort data.txt | uniq -u

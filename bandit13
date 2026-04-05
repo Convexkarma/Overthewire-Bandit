@@ -1,0 +1,151 @@
+~                                                                              11:20:13 AM
+> xxd -r val.txt > recovered.bin && file recovered.bin
+recovered.bin: gzip compressed data, was "data2.bin", last modified: Tue Oct 14 09:26:06 2025, max compression, from Unix, original size modulo 2^32 564
+
+ ~                                                                              11:20:49 AM
+> mv recovered.bin data.gz
+
+ ~                                                                              11:21:55 AM
+> gzip -d data.gz
+
+ ~                                                                              11:22:13 AM
+> ls
+data     Documents  enum4linux   hello.py            Music     plain.txt  Templates  venv
+Desktop  Downloads  get_flag.py  linux-wifi-hotspot  Pictures  Public     val.txt    Videos
+
+ ~                                                                              11:22:15 AM
+> file data
+data: bzip2 compressed data, block size = 900k
+
+ ~                                                                              11:22:23 AM
+> mv data data.bz2
+
+ ~                                                                              11:23:59 AM
+> ls
+data.bz2  Documents  enum4linux   hello.py            Music     plain.txt  Templates  venv
+Desktop   Downloads  get_flag.py  linux-wifi-hotspot  Pictures  Public     val.txt    Videos
+
+ ~                                                                              11:24:00 AM
+> bzip2 -d data.bz2
+
+ ~                                                                              11:24:09 AM
+> ls
+data     Documents  enum4linux   hello.py            Music     plain.txt  Templates  venv
+Desktop  Downloads  get_flag.py  linux-wifi-hotspot  Pictures  Public     val.txt    Videos
+
+ ~                                                                              11:24:13 AM
+> file data
+data: gzip compressed data, was "data4.bin", last modified: Tue Oct 14 09:26:06 2025, max compression, from Unix, original size modulo 2^32 20480
+
+ ~                                                                              11:24:20 AM
+> gzip -d data
+gzip: data: unknown suffix -- ignored
+
+ ~                                                                              11:24:40 AM
+> ls
+data     Documents  enum4linux   hello.py            Music     plain.txt  Templates  venv
+Desktop  Downloads  get_flag.py  linux-wifi-hotspot  Pictures  Public     val.txt    Videos
+
+ ~                                                                              11:24:49 AM
+> file data
+data: gzip compressed data, was "data4.bin", last modified: Tue Oct 14 09:26:06 2025, max compression, from Unix, original size modulo 2^32 20480
+
+ ~                                                                              11:25:00 AM
+> mv data data.gz
+
+ ~                                                                              11:25:53 AM
+> gzip -d data.gz
+
+ ~                                                                              11:26:01 AM
+> ls
+data     Documents  enum4linux   hello.py            Music     plain.txt  Templates  venv
+Desktop  Downloads  get_flag.py  linux-wifi-hotspot  Pictures  Public     val.txt    Videos
+
+ ~                                                                              11:26:02 AM
+> file data
+data: POSIX tar archive (GNU)
+
+ ~                                                                              11:26:08 AM
+> mv data data.tar
+
+ ~                                                                              11:26:50 AM
+> tar -xvf data.tar
+data5.bin
+
+ ~                                                                              11:27:26 AM
+> file data5.bin
+data5.bin: POSIX tar archive (GNU)
+
+ ~                                                                              11:28:17 AM
+> tar -xvf data5.bin
+data6.bin
+
+ ~                                                                              11:28:38 AM
+> file data6.bin
+data6.bin: bzip2 compressed data, block size = 900k
+
+ ~                                                                              11:28:46 AM
+> bzip2 -d data6.bin
+bzip2: Can't guess original name for data6.bin -- using data6.bin.out
+
+ ~                                                                              11:29:09 AM
+> mv data6.bin data.bz2
+mv: cannot stat 'data6.bin': No such file or directory
+
+ ~                                                                              11:29:52 AM
+> ls
+data5.bin      Desktop    enum4linux   linux-wifi-hotspot  plain.txt  val.txt
+data6.bin.out  Documents  get_flag.py  Music               Public     venv
+data.tar       Downloads  hello.py     Pictures            Templates  Videos
+
+ ~                                                                              11:30:01 AM
+> file data6.bin.out
+data6.bin.out: POSIX tar archive (GNU)
+
+ ~                                                                              11:30:14 AM
+> tar -xvf data6.bin.out
+data8.bin
+
+ ~                                                                              11:30:26 AM
+> file data8.bin
+data8.bin: gzip compressed data, was "data9.bin", last modified: Tue Oct 14 09:26:06 2025, max compression, from Unix, original size modulo 2^32 49
+
+ ~                                                                              11:30:33 AM
+> gzip -d data8.bin
+gzip: data8.bin: unknown suffix -- ignored
+
+ ~                                                                              11:31:01 AM
+> ls
+data5.bin      data.tar   Downloads    hello.py            Pictures   Templates  Videos
+data6.bin.out  Desktop    enum4linux   linux-wifi-hotspot  plain.txt  val.txt
+data8.bin      Documents  get_flag.py  Music               Public     venv
+
+ ~                                                                              11:31:07 AM
+> mv data8.bin data
+
+ ~                                                                              11:31:24 AM
+> gzip -d data
+gzip: data: unknown suffix -- ignored
+
+ ~                                                                              11:31:31 AM
+> mv data data.gz
+
+ ~                                                                              11:31:46 AM
+> gzip -d data.gz
+
+ ~                                                                              11:31:51 AM
+> ls
+data           data.tar   Downloads    hello.py            Pictures   Templates  Videos
+data5.bin      Desktop    enum4linux   linux-wifi-hotspot  plain.txt  val.txt
+data6.bin.out  Documents  get_flag.py  Music               Public     venv
+
+ ~                                                                              11:31:52 AM
+> file data
+data: ASCII text
+
+ ~                                                                              11:32:15 AM
+> cat data
+The password is FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+
+ ~FINALLY FOUND IT AFTER A MILLION COMMANDS
+ ONION LAYERS OF FORMAT CHANGING

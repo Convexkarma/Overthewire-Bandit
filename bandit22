@@ -1,0 +1,107 @@
+================================================================
+OverTheWire Bandit — Level 21 -> 22 Writeup
+Cron Job Privilege Escalation
+================================================================
+
+Level    : Bandit 21 -> 22
+Category : Cron Jobs / Privilege Escalation
+Host     : bandit.labs.overthewire.org:2220
+Flag     : tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q
+
+----------------------------------------------------------------
+OBJECTIVE
+----------------------------------------------------------------
+Retrieve the password for bandit22 while logged in as bandit21.
+The challenge involves finding a misconfigured cron job that runs
+as bandit22 and leaks the password to a world-readable temp file.
+
+----------------------------------------------------------------
+SOLUTION WALKTHROUGH
+----------------------------------------------------------------
+
+Step 1 — Inspect the cron jobs
+
+    cd /etc/cron.d/
+    ls
+
+Among the files you will see cronjob_bandit22.
+
+---
+
+Step 2 — Read the cron job definition
+
+    cat cronjob_bandit22
+
+Output:
+    @reboot bandit22 /usr/bin/cronjob_bandit22.sh &> /dev/null
+    * * * * * bandit22 /usr/bin/cronjob_bandit22.sh &> /dev/null
+
+What this means:
+  - The script runs as user bandit22 (has access to bandit22's files)
+  - It runs every minute (* * * * *)
+  - All output is discarded (&> /dev/null), so we can't watch it directly
+
+---
+
+Step 3 — Read the shell script
+
+    cat /usr/bin/cronjob_bandit22.sh
+
+Output:
+    #!/bin/bash
+    chmod 644 /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv
+    cat /etc/bandit_pass/bandit22 > /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv
+
+The script:
+  - Sets the temp file to 644 (world-readable)
+  - Copies bandit22's password into that temp file every minute
+
+---
+
+Step 4 — Read the temp file
+
+    cat /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv
+
+This prints the password: tRae0UfB9v0UzbCdn9cY0gQnds9GF58Q
+
+---
+
+Step 5 — Log in as bandit22
+
+    ssh bandit22@bandit.labs.overthewire.org -p 2220
+
+----------------------------------------------------------------
+SECURITY LESSON
+----------------------------------------------------------------
+
+This challenge shows a classic misconfigured cron job vulnerability.
+Three separate mistakes combine to create the exposure:
+
+1. Sensitive data written to /tmp
+   /tmp is accessible to all local users. Writing passwords here,
+   even temporarily, means any user on the system can read them.
+
+2. World-readable permissions (chmod 644)
+   The chmod 644 call explicitly makes the file readable by everyone.
+   The fix is chmod 600 so only the owning user (bandit22) can read it.
+
+3. Predictable file path
+   A hardcoded filename makes the file trivial to find. An attacker
+   who knows the path just has to wait for the cron job to run.
+
+Real-world fixes:
+  - Never write credentials to the filesystem, even temporarily
+  - If a temp file is unavoidable, use chmod 600 + a random filename
+  - Scope cron jobs to the minimum privilege required
+  - Audit /etc/cron.d/ and crontab -l regularly for over-privileged tasks
+
+----------------------------------------------------------------
+COMMAND QUICK REFERENCE
+----------------------------------------------------------------
+
+  ls /etc/cron.d/                           List scheduled cron jobs
+  cat cronjob_bandit22                      Read the cron job definition
+  cat /usr/bin/cronjob_bandit22.sh          Inspect the script being run
+  cat /tmp/t7O6lds9S0RqQh9aMcz6ShpAoZKF7fgv   Read the password
+
+================================================================

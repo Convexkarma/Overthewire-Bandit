@@ -1,0 +1,20 @@
+bandit20@bandit:~$ echo '0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO' | nc -lv -p 4444 & //Runs in background
+
+
+
+bandit20@bandit:~$ Listening on 0.0.0.0 4444
+
+Connection received on localhost 42540
+
+EeoULMCra2q0dSkYj561DX7s1CpBuOBt
+
+Connection received on localhost 57300
+
+
+
+
+bandit20@bandit:~$ ls
+
+suconnect
+
+bandit20@bandit:~$ ./suconnect 4444

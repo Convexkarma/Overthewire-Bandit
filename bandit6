@@ -1,0 +1,10 @@
+HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+
+So here I used the find command because they had specified the file size so I used find together with the -size switch to gauge size and the . operator to make it look into all directories and subdirectories
+
+find . -size 1033c
+
+The c - bytes
+    k - kiloobytes
+    M - megabytes
+    G - gigabytes
