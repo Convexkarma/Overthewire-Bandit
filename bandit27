@@ -1,0 +1,9 @@
+etc/bandit_pass/bandit27’: No such file or directory
+bandit26@bandit:~$ ./bandit27-do cat /etc/bandit_pass/bandit27
+
+upsNCc7vzaRDx6oZC6GiR6ERwe1MowGB
+bandit26@bandit:~$
+
+
+I used the setuid binary to read bandit27 passs using bandit27 privileges
+

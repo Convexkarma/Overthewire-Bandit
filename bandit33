@@ -1,0 +1,5 @@
+$ cat /etc/bandit_pass/abandit23
+cat: /etc/bandit_pass/abandit23: No such file or directory
+$ cat /etc/bandit_pass/bandit33
+tQdtbs5D5i2vJwkO8mEyYEyTL8izoeJ0
+$

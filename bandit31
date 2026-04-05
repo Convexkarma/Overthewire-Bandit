@@ -1,0 +1,9 @@
+
+ ~/Desktop/Overthewire_notes/repo/.git  master                                                                manu@kali  08:05:36 PM
+> git tag
+
+ ~/Desktop/Overthewire_notes/repo/.git  master                                                            3s  manu@kali  08:16:32 PM
+> git show secret
+
+ ~/Desktop/Overthewire_notes/repo/.git  master                                                            6s  manu@kali  08:16:48 PM
+> fb5S2xb7bRyFmAvQYQGEqsbhVyJqhnDy

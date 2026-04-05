@@ -1,0 +1,113 @@
+acpi                      issue.drifter.fail          pam.d
+adduser.conf              issue.drifter.localhost     passwd
+alternatives              issue.formulaone            passwd-
+apache2                   issue.formulaone.fail       perl
+apparmor                  issue.formulaone.localhost  pki
+apparmor.d                issue.krypton               plymouth
+apport                    issue.krypton.fail          pm
+apt                       issue.krypton.localhost     polkit-1
+bandit_pass               issue.leviathan             pollinate
+bash.bashrc               issue.leviathan.fail        ppp
+bash_completion           issue.leviathan.localhost   profile
+bash_completion.d         issue.manpage               profile.d
+behemoth_pass             issue.manpage.fail          protocols
+bindresvport.blacklist    issue.manpage.localhost     python3
+binfmt.d                  issue.maze                  python3.12
+byobu                     issue.maze.fail             rc0.d
+ca-certificates           issue.maze.localhost        rc1.d
+ca-certificates.conf      issue.narnia                rc2.d
+chrony                    issue.narnia.fail           rc3.d
+cloud                     issue.narnia.localhost      rc4.d
+console-setup             issue.net                   rc5.d
+credstore                 issue.utumno                rc6.d
+credstore.encrypted       issue.utumno.fail           rcS.d
+cron.d                    issue.utumno.localhost      resolv.conf
+cron.daily                issue.vortex                rmt
+cron.hourly               issue.vortex.fail           rpc
+cron.monthly              issue.vortex.localhost      rsyslog.conf
+crontab                   kernel                      rsyslog.d
+cron.weekly               krypton_pass                screenrc
+cron.yearly               landscape                   security
+cryptsetup-initramfs      ldap                        selinux
+crypttab                  ld.so.cache                 sensors3.conf
+dbus-1                    ld.so.conf                  sensors.d
+debconf.conf              ld.so.conf.d                services
+debian_version            legal                       sgml
+debuginfod                leviathan_pass              shadow
+default                   libaudit.conf               shadow-
+deluser.conf              libblockdev                 shells
+depmod.d                  libibverbs.d                skel
+dhcp                      libnl-3                     sos
+dhcpcd.conf               lighttpd                    ssh
+dpkg                      locale.alias                ssl
+drifter_pass              locale.conf                 stunnel
+e2scrub.conf              locale.gen                  subgid
+ec2_version               localtime                   subgid-
+emacs                     logcheck                    subuid
+environment               login.defs                  subuid-
+ethertypes                logrotate.conf              sudo.conf
+fonts                     logrotate.d                 sudoers
+formulaone_pass           lsb-release                 sudoers.d
+fstab                     ltrace.conf                 sudo_logsrvd.conf
+fuse.conf                 lvm                         supercat
+fwupd                     machine-id                  supervisor
+gai.conf                  magic                       sysctl.conf
+gdb                       magic.mime                  sysctl.d
+gitconfig                 manpage_pass                sysstat
+gnutls                    manpath.config              systemd
+gprofng.rc                maze_pass                   terminfo
+groff                     mdadm                       timezone
+group                     mime.types                  tmpfiles.d
+group-                    mke2fs.conf                 ubuntu-advantage
+grub.d                    ModemManager                ucf.conf
+gshadow                   modprobe.d                  udev
+gshadow-                  modules                     udisks2
+gss                       modules-load.d              ufw
+hdparm.conf               motd                        update-manager
+hibagent-config.cfg       mtab                        update-motd.d
+hibinit-config.cfg        multipath                   update-notifier
+host.conf                 multipath.conf              usb_modeswitch.conf
+hostname                  nanorc                      usb_modeswitch.d
+hosts                     narnia_pass                 utumno_pass
+hosts.allow               needrestart                 vconsole.conf
+hosts.deny                netconfig                   vim
+init.d                    netplan                     vmware-tools
+initramfs-tools           network                     vortex_pass
+inputrc                   networkd-dispatcher         vtrgb
+iproute2                  networks                    watchdog.conf
+iscsi                     newt                        wgetrc
+issue                     nftables.conf               X11
+issue.bandit              nsswitch.conf               xattr.conf
+issue.bandit.fail         opt                         xdg
+issue.bandit.localhost    os-release                  xinetd.conf
+issue.behemoth            overlayroot.conf            xinetd.d
+issue.behemoth.fail       overlayroot.local.conf      xml
+issue.behemoth.localhost  PackageKit                  zsh_command_not_found
+issue.drifter             pam.conf
+bandit14@bandit:/etc$ cd bandit_pass
+bandit14@bandit:/etc/bandit_pass$ cd bandit14
+-bash: cd: bandit14: Not a directory
+bandit14@bandit:/etc/bandit_pass$ ls
+bandit0   bandit13  bandit18  bandit22  bandit27  bandit31  bandit6
+bandit1   bandit14  bandit19  bandit23  bandit28  bandit32  bandit7
+bandit10  bandit15  bandit2   bandit24  bandit29  bandit33  bandit8
+bandit11  bandit16  bandit20  bandit25  bandit3   bandit4   bandit9
+bandit12  bandit17  bandit21  bandit26  bandit30  bandit5
+bandit14@bandit:/etc/bandit_pass$ cd bandit14
+-bash: cd: bandit14: Not a directory
+bandit14@bandit:/etc/bandit_pass$ cat bandit14
+MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
+bandit14@bandit:/etc/bandit_pass$ nc localhost 30000
+^C
+bandit14@bandit:/etc/bandit_pass$ nc localhost30000
+nc: missing port number
+
+
+bandit14@bandit:/etc/bandit_pass$ nc localhost 30000
+
+MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
+
+Correct!
+
+8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo --------------pass to bandit 15 you just learnt netcat
+

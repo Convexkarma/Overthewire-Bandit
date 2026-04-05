@@ -1,0 +1,5 @@
+
+morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+ I got it after the command
+
+ find / -size 33c  -group bandit6 -user bandit7 2>/dev/null

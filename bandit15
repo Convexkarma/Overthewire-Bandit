@@ -1,0 +1,151 @@
+closed
+bandit14@bandit:/etc/bandit_pass$ openssl s_client localhost:30001
+CONNECTED(00000003)
+Can't use SSL_get_servername
+depth=0 CN = SnakeOil
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 CN = SnakeOil
+verify return:1
+---
+Certificate chain
+ 0 s:CN = SnakeOil
+   i:CN = SnakeOil
+   a:PKEY: rsaEncryption, 4096 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Jun 10 03:59:50 2024 GMT; NotAfter: Jun  8 03:59:50 2034 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIFBzCCAu+gAwIBAgIUBLz7DBxA0IfojaL/WaJzE6Sbz7cwDQYJKoZIhvcNAQEL
+BQAwEzERMA8GA1UEAwwIU25ha2VPaWwwHhcNMjQwNjEwMDM1OTUwWhcNMzQwNjA4
+MDM1OTUwWjATMREwDwYDVQQDDAhTbmFrZU9pbDCCAiIwDQYJKoZIhvcNAQEBBQAD
+ggIPADCCAgoCggIBANI+P5QXm9Bj21FIPsQqbqZRb5XmSZZJYaam7EIJ16Fxedf+
+jXAv4d/FVqiEM4BuSNsNMeBMx2Gq0lAfN33h+RMTjRoMb8yBsZsC063MLfXCk4p+
+09gtGP7BS6Iy5XdmfY/fPHvA3JDEScdlDDmd6Lsbdwhv93Q8M6POVO9sv4HuS4t/
+jEjr+NhE+Bjr/wDbyg7GL71BP1WPZpQnRE4OzoSrt5+bZVLvODWUFwinB0fLaGRk
+GmI0r5EUOUd7HpYyoIQbiNlePGfPpHRKnmdXTTEZEoxeWWAaM1VhPGqfrB/Pnca+
+vAJX7iBOb3kHinmfVOScsG/YAUR94wSELeY+UlEWJaELVUntrJ5HeRDiTChiVQ++
+wnnjNbepaW6shopybUF3XXfhIb4NvwLWpvoKFXVtcVjlOujF0snVvpE+MRT0wacy
+tHtjZs7Ao7GYxDz6H8AdBLKJW67uQon37a4MI260ADFMS+2vEAbNSFP+f6ii5mrB
+18cY64ZaF6oU8bjGK7BArDx56bRc3WFyuBIGWAFHEuB948BcshXY7baf5jjzPmgz
+mq1zdRthQB31MOM2ii6vuTkheAvKfFf+llH4M9SnES4NSF2hj9NnHga9V08wfhYc
+x0W6qu+S8HUdVF+V23yTvUNgz4Q+UoGs4sHSDEsIBFqNvInnpUmtNgcR2L5PAgMB
+AAGjUzBRMB0GA1UdDgQWBBTPo8kfze4P9EgxNuyk7+xDGFtAYzAfBgNVHSMEGDAW
+gBTPo8kfze4P9EgxNuyk7+xDGFtAYzAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3
+DQEBCwUAA4ICAQAKHomtmcGqyiLnhziLe97Mq2+Sul5QgYVwfx/KYOXxv2T8ZmcR
+Ae9XFhZT4jsAOUDK1OXx9aZgDGJHJLNEVTe9zWv1ONFfNxEBxQgP7hhmDBWdtj6d
+taqEW/Jp06X+08BtnYK9NZsvDg2YRcvOHConeMjwvEL7tQK0m+GVyQfLYg6jnrhx
+egH+abucTKxabFcWSE+Vk0uJYMqcbXvB4WNKz9vj4V5Hn7/DN4xIjFko+nREw6Oa
+/AUFjNnO/FPjap+d68H1LdzMH3PSs+yjGid+6Zx9FCnt9qZydW13Miqg3nDnODXw
++Z682mQFjVlGPCA5ZOQbyMKY4tNazG2n8qy2famQT3+jF8Lb6a4NGbnpeWnLMkIu
+jWLWIkA9MlbdNXuajiPNVyYIK9gdoBzbfaKwoOfSsLxEqlf8rio1GGcEV5Hlz5S2
+txwI0xdW9MWeGWoiLbZSbRJH4TIBFFtoBG0LoEJi0C+UPwS8CDngJB4TyrZqEld3
+rH87W+Et1t/Nepoc/Eoaux9PFp5VPXP+qwQGmhir/hv7OsgBhrkYuhkjxZ8+1uk7
+tUWC/XM0mpLoxsq6vVl3AJaJe1ivdA9xLytsuG4iv02Juc593HXYR8yOpow0Eq2T
+U5EyeuFg5RXYwAPi7ykw1PW7zAPL4MlonEVz+QXOSx6eyhimp1VZC11SCg==
+-----END CERTIFICATE-----
+subject=CN = SnakeOil
+issuer=CN = SnakeOil
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 2103 bytes and written 373 bytes
+Verification error: self-signed certificate
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 4096 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 18 (self-signed certificate)
+---
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: B9A94E2B73CC5A986197657FA2A07DB913746E7CB93B22C7FF7DC32507476BBB
+    Session-ID-ctx:
+    Resumption PSK: 22F3641DF396AF670568EBA76AF3C973EDF16734A9549AEC04DE88F57E0C61ECBA148BFCE0E5A0F7332FAB0ED543EE30
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 3d bf b8 cc d8 66 17 4c-f9 cc fb 19 9a 2c 0b 08   =....f.L.....,..
+    0010 - ab e1 8b 7f 8e a4 11 43-6d 51 0a e9 59 9a 7c 72   .......CmQ..Y.|r
+    0020 - 86 85 1d 04 8f 6e e2 4f-1c da 25 de 43 1e 9d a7   .....n.O..%.C...
+    0030 - 5b e5 05 a7 c1 41 42 8f-e9 63 4a 93 4e 3a 44 0f   [....AB..cJ.N:D.
+    0040 - db e2 3a 5f 39 23 39 c8-df 61 af a4 e3 8d d4 3c   ..:_9#9..a.....<
+    0050 - 34 a0 20 ce 89 8f d9 c2-8a a4 8a 47 ca 43 e0 b0   4. ........G.C..
+    0060 - 0b 9c 36 24 67 e5 f0 a2-7b 67 a1 9d 8e d4 4d ac   ..6$g...{g....M.
+    0070 - ad 11 f7 e3 9c 28 77 25-33 9c 9a bf 72 5c c2 f0   .....(w%3...r\..
+    0080 - 0d 98 4e b1 6a 0c eb 0d-1a db a2 8e dd 60 6c af   ..N.j........`l.
+    0090 - 3a e4 54 36 31 ee c7 39-da 89 02 0d 73 6b 79 d3   :.T61..9....sky.
+    00a0 - 60 3e 53 be 9c 51 2e da-61 eb 3b 0d 14 1a b3 6a   `>S..Q..a.;....j
+    00b0 - 5a 98 1b 5d 0a 92 f9 45-67 2c 9a 8f fb 3a 52 b1   Z..]...Eg,...:R.
+    00c0 - a0 57 97 11 87 72 72 54-e0 db 73 9e c9 e3 d1 70   .W...rrT..s....p
+    00d0 - bd 44 f3 7a ea 53 0d 2a-72 29 12 de a1 2b 9d 71   .D.z.S.*r)...+.q
+
+    Start Time: 1773348427
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: DCC9F8712F9061E4AFEF3CD9B8DA8AE178C86ACFBEE081020CD4201A1EEBDD2F
+    Session-ID-ctx:
+    Resumption PSK: 02F63AB41145AC85A7FE15B6DEAA284C3C2706D052277BEAB07752CA84CCF053FDA216C624A86B7568DC100F595C6597
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 3d bf b8 cc d8 66 17 4c-f9 cc fb 19 9a 2c 0b 08   =....f.L.....,..
+    0010 - 8d c0 70 4d 97 46 aa 3f-e8 96 e6 6c 41 89 36 b8   ..pM.F.?...lA.6.
+    0020 - 05 22 f4 99 b8 f0 a8 fd-78 6b b8 f0 0f 84 af fc   ."......xk......
+    0030 - 99 47 72 dd 31 64 24 24-89 42 73 cc 72 0d dd 6b   .Gr.1d$$.Bs.r..k
+    0040 - 15 45 c5 16 83 1c 9a db-9d 9a b1 c0 a6 ab bf 3f   .E.............?
+    0050 - 24 7d b6 fc 6a 9a 30 7e-93 57 2a 7b 6e a1 60 f1   $}..j.0~.W*{n.`.
+    0060 - a4 88 2b 2f 21 2c 79 f9-79 da 8e a8 b5 1f 4e da   ..+/!,y.y.....N.
+    0070 - 78 fe 1f cb 7b 41 1d 68-c5 97 62 00 20 45 af a9   x...{A.h..b. E..
+    0080 - e5 b7 0e 7d 12 29 d2 78-ec e0 8f f1 63 7c 56 46   ...}.).x....c|VF
+    0090 - 37 79 ff df f5 65 5b 33-4d f6 fd b8 54 95 9b 6f   7y...e[3M...T..o
+    00a0 - bf 85 7f c7 dd f9 23 69-9e f2 68 d5 5f e9 50 0f   ......#i..h._.P.
+    00b0 - ca e9 6d d0 09 96 87 17-67 a4 24 bb 68 94 55 2d   ..m.....g.$.h.U-
+    00c0 - 7c a9 34 ba 5c 90 48 bd-f2 e4 92 0d 23 a8 45 31   |.4.\.H.....#.E1
+    00d0 - 28 d3 60 a2 14 5a 9f 3c-df a4 a4 fc 8c f2 71 22   (.`..Z.<......q"
+
+    Start Time: 1773348427
+    Timeout   : 7200 (sec)
+    Verify return code: 18 (self-signed certificate)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
+Correct!
+kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
+
+closed
+
+
+
+
+
+#commands used
+
+openssl s_client localhost:30001
+
+learnt about openssl

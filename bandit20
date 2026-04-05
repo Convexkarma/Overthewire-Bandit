@@ -1,0 +1,25 @@
+bandit19@bandit:~$ ./bandit20-do ls -l /etc/bandit_pass/bandit20
+-r-------- 1 bandit20 bandit20 33 Oct 14 09:25 /etc/bandit_pass/bandit20
+bandit19@bandit:~$ ./bandit20-do cat /etc/bandit_pass/bandit20
+0qXahG8ZjOVMN9Ghs7iOWsCfZyXOUbYO
+bandit19@bandit:~$
+
+I used the setuid binary
+A setuid (Set User ID) binary is a special type of executable file that, when run, executes with the permissions of the file's owner rather than the user who started it. [1, 2, 3, 4, 5]
+How It Works
+
+* Standard Behavior: Normally, if you run a command like ls, it runs with your identity and can only see files you have permission to see.
+* Setuid Behavior: When the setuid bit is active, the operating system ignores your identity for that specific process and assumes the identity of the file owner.
+* Visual Indicator: You can spot these binaries by looking for an "s" in the owner's execute field (e.g., -rwsr-xr-x) when running ls -l. [5, 6, 7, 8, 9]
+
+Why Does It Exist?
+It allows regular users to perform specific, high-privilege tasks safely without needing full administrative (root) access. Common examples include: [3, 4, 6, 10, 11]
+
+* passwd: To change your password, the system must write to /etc/shadow, a file only root can edit. The passwd binary is a setuid file owned by root, giving you just enough power to update your own entry in that secret file.
+* ping: Sending network packets often requires raw socket access, which is restricted. The ping command uses setuid to gain those rights temporarily.
+* sudo: This is itself a setuid binary owned by root, which is how it has the power to elevate your permissions in the first place. [6, 7, 11, 12, 13, 14, 15]
+
+*Security Risks*
+Because these files grant elevated privileges, they are "gold mines" for attackers. If a programmer makes a mistake in a setuid binary (like a buffer overflow), an attacker can exploit it to run their own code as the file's owner—often resulting in a full system takeover (privilege escalation). [16, 17, 18, 19]
+Key Restriction: Modern Linux systems almost always ignore the setuid bit on scripts (like .sh or .py files) because they are too easy to manipulate. It only works on compiled, binary code. [6, 17, 20]
+Would you like to know how to find all setuid binaries on your current system to see which "gatekeepers" are installed?

@@ -1,0 +1,11 @@
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+o 7.2                                      bandit0help.txt *
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+this was the key to bandit 1
+format of ssh is
+
+ssh banditx@bandit.labs.overthewire.org -p2220
+
+don't forget the port
+
+

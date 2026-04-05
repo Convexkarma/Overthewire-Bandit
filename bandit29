@@ -1,0 +1,67 @@
+# Bandit Notes
+Some notes for level29 of bandit.
+
+## credentials
+
+- username: bandit29
+- password: xxxxxxxxxx
+
+ ~/Desktop/Overthewire notes/repo  master                                                             1m 16s  manu@kali  07:24:52 PM
+> git checkout b5ed4b5a3499533c2611217c8780e8ead48609f6
+Note: switching to 'b5ed4b5a3499533c2611217c8780e8ead48609f6'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at b5ed4b5 fix info leak
+
+ ~/Desktop/Overthewire notes/repo  @b5ed4b5a                                                                  manu@kali  07:24:59 PM
+> cat README.md
+# Bandit Notes
+Some notes for level29 of bandit.
+
+## credentials
+
+- username: bandit29
+- password: xxxxxxxxxx
+
+
+ ~/Desktop/Overthewire notes/repo  @b5ed4b5a                                                                  manu@kali  07:25:27 PM
+> ls
+README.md
+
+ ~/Desktop/Overthewire notes/repo  @b5ed4b5a                                                                  manu@kali  07:25:30 PM
+> git log
+
+ ~/Desktop/Overthewire notes/repo  @b5ed4b5a                                                             27s  manu@kali  07:26:50 PM
+>
+
+ ~/Desktop/Overthewire notes/repo  @b5ed4b5a                                                                  manu@kali  07:26:50 PM
+> git checkout 8b7c651b37ce7a94633b7b7b7c980ded19a16e4f
+Previous HEAD position was b5ed4b5 fix info leak
+HEAD is now at 8b7c651 add missing data
+
+ ~/Desktop/Overthewire notes/repo  @8b7c651b                                                                  manu@kali  07:26:57 PM
+> cat README.md
+# Bandit Notes
+Some notes for level29 of bandit.
+
+## credentials
+
+- username: bandit29
+- password: 4pT1t5DENaYuqnqvadYs1oE4QLCdjmJ7
+
+
+I used git to check one commit up to see the changes made on the file and view them

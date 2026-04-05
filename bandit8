@@ -1,0 +1,5 @@
+dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+
+cat data.txt | grep "millionth"
+
+gave me the line with the password
